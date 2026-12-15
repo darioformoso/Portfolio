@@ -9,7 +9,7 @@ const DEVICON = 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons';
 })
 export class HomeComponent {
   public url =
-    'https://docs.google.com/document/d/1tzzcRupg5GkWoQo4VLyOtz05AE2LFvwfI0bSLiabD_I/preview';
+    'https://docs.google.com/document/d/1tzzcRupg5GkWoQo4VLyOtz05AE2LFvwfI0bSLiabD_I/edit?tab=t.0#heading=h.48l9py4d657g';
 
   public icons: Array<{ icon: string; link: string }> = [
     {
