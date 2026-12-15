@@ -76,4 +76,33 @@
       padding: 4px;
     }
   }
+
+  // Computers only: grow and reveal the name on hover. Touch screens stay put.
+  @media (hover: hover) and (pointer: fine) {
+    .skills {
+      li {
+        background: transparent;
+
+        img,
+        span {
+          transition: all 100ms ease-out;
+        }
+
+        span {
+          opacity: 0;
+        }
+
+        &:hover {
+          img {
+            transform: scale(1.4);
+          }
+
+          span {
+            opacity: 1;
+            transform: translateY(8px);
+          }
+        }
+      }
+    }
+  }
 }
