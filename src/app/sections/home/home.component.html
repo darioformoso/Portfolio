@@ -1,18 +1,21 @@
-<div class="wrapper">
-  <div class="left-side">
-    <h1>Hi, I'm</h1>
-    <h1 class="name">&nbsp;Formi</h1>
-    <h2>a Front-End Developer</h2>
-    <div class="info">
-      <primary-button (click)="onClick()" alternativeText="Download"
-        >Resume</primary-button
-      >
-      <div class="links">
-        @for(icon of icons; track icon.icon){
-        <home-link [icon]="icon.icon" [link]="icon.link"></home-link>
-        }
-      </div>
+<main class="wrapper">
+  <h1 class="name">Dario Formoso</h1>
+  <h2>Mechanical Engineering Technology Student</h2>
+  <p>
+    Former developer now working on an associate degree in mechanical
+    engineering technology. Engineering projects coming as I complete them.
+  </p>
+
+  <h3>Background</h3>
+  <p>Front-end development with Angular and TypeScript.</p>
+
+  <h3>Get in touch</h3>
+  <div class="info">
+    <primary-button (click)="onClick()">Resume</primary-button>
+    <div class="links">
+      @for(icon of icons; track icon.icon){
+      <home-link [icon]="icon.icon" [link]="icon.link"></home-link>
+      }
     </div>
   </div>
-  <div class="right-side"></div>
-</div>
+</main>
