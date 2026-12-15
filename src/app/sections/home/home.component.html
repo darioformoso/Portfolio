@@ -1,21 +1,45 @@
 <main class="wrapper">
-  <h1 class="name">Dario Formoso</h1>
-  <h2>Mechanical Engineering Technology Student</h2>
-  <p>
-    Former developer now working on an associate degree in mechanical
-    engineering technology. Engineering projects coming as I complete them.
-  </p>
-
-  <h3>Background</h3>
-  <p>Front-end development with Angular and TypeScript.</p>
-
-  <h3>Get in touch</h3>
-  <div class="info">
+  <section class="intro">
+    <h1 class="name">Dario Formoso</h1>
+    <h2 class="headline">Mechanical Engineering Technology Student</h2>
     <primary-button (click)="onClick()">Resume</primary-button>
+  </section>
+
+  <section>
+    <h2>About</h2>
+    <p>
+      I worked as a developer, and I'm now building a career in mechanical
+      engineering technology. Engineering projects coming as I complete them.
+    </p>
+  </section>
+
+  <section>
+    <h2>Software Skills</h2>
+    @for(group of skillGroups; track group.title){
+    <h3>{{ group.title }}</h3>
+    <ul class="skills">
+      @for(skill of group.skills; track skill.name){
+      <li>
+        <img [src]="skill.image" alt="" />
+        <span>{{ skill.name }}</span>
+      </li>
+      }
+    </ul>
+    }
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <p>Associate degree in Mechanical Engineering Technology (in progress)</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Find me on LinkedIn or GitHub.</p>
     <div class="links">
       @for(icon of icons; track icon.icon){
       <home-link [icon]="icon.icon" [link]="icon.link"></home-link>
       }
     </div>
-  </div>
+  </section>
 </main>
