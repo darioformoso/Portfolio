@@ -20,7 +20,11 @@
     <ul class="skills">
       @for(skill of group.skills; track skill.name){
       <li>
+        @if(skill.image){
         <img [src]="skill.image" alt="" />
+        } @else {
+        <span class="badge" aria-hidden="true">{{ skill.name }}</span>
+        }
         <span>{{ skill.name }}</span>
       </li>
       }

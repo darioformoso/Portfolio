@@ -54,7 +54,7 @@ export class HomeComponent {
       title: 'Other',
       skills: [
         { name: 'MongoDB', image: `${DEVICON}/mongodb/mongodb-original.svg` },
-        { name: 'AWS', image: `${DEVICON}/amazonwebservices/amazonwebservices-plain-wordmark.svg` },
+        { name: 'AWS', image: '' },
         { name: 'Node.js', image: `${DEVICON}/nodejs/nodejs-original-wordmark.svg` },
       ],
     },
